@@ -21,8 +21,7 @@ Welcome to the Intro-to-Wearables-Blog wiki!
     - **If you are inspired to include additional media with the text, please do so as well.**
 - **Read:**
     - Circuits, Chapter 1 of [[Make: Wearable Electronics](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=drive_link)](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=drive_link) by Kate Hartman
-        - **Blog** any questions you have as we will go over them in class. If you do not have any questions, please note this and why (*ex. I am familiar with this aspect of electronics, etc.*)
-              I dont really have any specific question - I learned advanced physics in 1st year of college and is familiar with the topic!
+        - **Blog** I dont really have any specific question - I learned advanced physics in 1st year of college and is familiar with the topic!
             - Also note any inspiration that comes up for you. Maybe a project idea comes to you or maybe something makes you think of an artist you like, etc.
 - **Complete Paper Circuit:**
     - Post a picture of the completed circuit on your blog. If you had any questions, please post those as well.
