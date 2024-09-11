@@ -3,15 +3,19 @@ Welcome to the Intro-to-Wearables-Blog wiki!
 - Think about how you exist in the world today. Consider the various settings you enter and how those environments and people have had an impact on your presentation. *Feel free to share as much or as little as you would like. The goal is for me to get to know more about you and for you to take time to really think about you in space as it relates to adornment, gesture and communication.*
     - **Journal** your observations of the following:
         - How do you communicate to those around you using head and face adornments?
+          By the design and overall vibe its giving, I would always go for pieces that shows who I am.
         - Are there certain items that are worn in specific settings?
+          I would go for more minimalistic items when I go to work or have more formal/professional events to attend, or pieces that would look professional from afar but have little details with cute designs if you look closely. On days of casual meetups or going out with friends I would go for the pieces that really shows my personality and identity, also I would try to match it with the vibe I am going for on that specific day.
         - What items communicate to the masses and what communicate to individuals?
-        - How do you communicate using gestures/movement involving the head, neck and face?
-        - What are those gestures?
-        - What are you communicating?
+          I would say larger and bolder accessories would catch attention from afar and communicate with the mass. I remembered once wearing a huge cloud shaped layered black hat to an edgy event and everyone was staring at me on the subway it was kind of awkward but it did communicate. On the other hand, smaller details like rings or subtle lip color/eye shadow are noticed by those closer, offering a more personal communication.
+        - How do you communicate using gestures/movement involving the head, neck and face? What are those gestures? What are you communicating?
+          Nods and smiles - friendly and tentative; slightly look down and maybe with my hand on my chin - thinking on my own don't disturb me.
         - Who are you speaking to?
+          The person i am speaking to or strangers.
         - **Include descriptions (or documentation) of any sounds, colors, textures, shapes or even text that you**
     - **Consider**:
-        - What might you be communicating that you were not aware of?
-        - What adornments and/or gestures were intentional?
+        - What might you be communicating that you were not aware of? What adornments and/or gestures were intentional?
+          I believe many of the adornments I choose are intentional. They are chosen based on how I want to be perceived in different settings. However, I’m now more aware that some gestures, like head tilts or subtle eyebrow raises, are often unintentional yet still communicate my internal state to others. The act of playing with my hair, for example, is usually unintentional but might signal nervousness or distraction to others.
         - What was unintentional?
+          A surprising realization is how my silence combined with certain facial expressions might unintentionally communicate judgment or disinterest. I always get this from my friend when I was thinking or just spacing out that "Are you angry at me rn?" while actually I was just doing nothing.
     - **If you are inspired to include additional media with the text, please do so as well.**
