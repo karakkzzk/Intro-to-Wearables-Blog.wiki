@@ -19,6 +19,11 @@ Welcome to the Intro-to-Wearables-Blog wiki!
         - **What was unintentional?**
           A surprising realization is how my silence combined with certain facial expressions might unintentionally communicate judgment or disinterest. I always get this from my friend when I was thinking or just spacing out that "Are you angry at me rn?" while actually I was just doing nothing.
     - **If you are inspired to include additional media with the text, please do so as well.**
+- **Read:**
+    - Circuits, Chapter 1 of [[Make: Wearable Electronics](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=drive_link)](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=drive_link) by Kate Hartman
+        - **Blog** any questions you have as we will go over them in class. If you do not have any questions, please note this and why (*ex. I am familiar with this aspect of electronics, etc.*)
+              I dont really have any specific question - I learned advanced physics in 1st year of college and is familiar with the topic!
+            - Also note any inspiration that comes up for you. Maybe a project idea comes to you or maybe something makes you think of an artist you like, etc.
 - **Complete Paper Circuit:**
     - Post a picture of the completed circuit on your blog. If you had any questions, please post those as well.
 ![IMG_6930](https://github.com/user-attachments/assets/c5c22460-99e6-4a06-8e84-e0a821e762f9)
