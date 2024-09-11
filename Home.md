@@ -22,8 +22,6 @@ Welcome to the Intro-to-Wearables-Blog wiki!
 - **Complete Paper Circuit:**
     - Post a picture of the completed circuit on your blog. If you had any questions, please post those as well.
 ![IMG_6930](https://github.com/user-attachments/assets/c5c22460-99e6-4a06-8e84-e0a821e762f9)
-![IMG_6930](https://github.com/user-attachments/assets/c5c22460-99e6-4a06-8e84-e0a821e762f9)
-![IMG_6929](https://github.com/user-attachments/assets/c48b07ab-bdae-44cd-9720-9327dcb602b2)
 ![IMG_6929](https://github.com/user-attachments/assets/c48b07ab-bdae-44cd-9720-9327dcb602b2)
 
 
