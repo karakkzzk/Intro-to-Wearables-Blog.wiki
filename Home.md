@@ -8,12 +8,22 @@ PComp Lab(s):
 [Lab: Wires and Breadboards](https://docs.google.com/document/d/1XJPeSFPp4xJSmP0q9o4IvFwVPH7vj8gxext8d8oahJ0/edit?usp=sharing)
 
 [Project 1: Homemade switch](https://docs.google.com/document/d/1moIMH-AktVWSR1833GH_WB5l3k0nguCzhXzZJyowGz4/edit?usp=sharing)
+**Creepy Bunny**
+For this project, I modified a bunny I had that I have alway found creepy to create an LED lighting effect using a homemade switch.
 
+Process & Challenges
+I first attempted to use a phone cell to make the LEDs light-sensitive, but the coin battery had too low a voltage, so the idea failed. I then tried larger LEDs, but they required a higher voltage battery, and the connections weren’t stable. Eventually, I switched to smaller LEDs, which worked well with the available materials. I used a simple switch made from coins and copper tape, which completed the circuit when touched, making the bunny’s eyes glow red.
+
+What I Would Do Differently
+I’d experiment with better power sources to enable more complex designs, like light sensitivity.
+I’d refine the homemade switch to make it more responsive and better integrated into the toy.
+
+Questions Moving Forward
+How can I improve the switch’s responsiveness while keeping the design simple?
+What are the best ways to ensure connection stability?
 ![IMG_7077](https://github.com/user-attachments/assets/e2b6699b-8b0f-4c74-8cea-2c7411a36d37)
 ![IMG_7078](https://github.com/user-attachments/assets/28e6969e-5cfc-4f38-b7b2-fbee20425207)
 ![IMG_7079](https://github.com/user-attachments/assets/57111962-e29a-4347-b994-d3d46d7a2112)
-
-
 
 Read:
 Switches, Chapter 3  of[ Make: Wearable Electronics by Kate Hartman](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=sharing)
