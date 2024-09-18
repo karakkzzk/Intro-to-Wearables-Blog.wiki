@@ -2,9 +2,18 @@ Welcome to the Intro-to-Wearables-Blog wiki!
 
 # Assignment 2
 PComp Lab(s):
+
 [Lab: Practice with a multimeter](https://docs.google.com/document/d/1iG-I4qj8AGBvXR4HMidr6qQIhVpLTf6FMN5CJBtEaDg/edit?usp=sharing)
+
 [Lab: Wires and Breadboards](https://docs.google.com/document/d/1XJPeSFPp4xJSmP0q9o4IvFwVPH7vj8gxext8d8oahJ0/edit?usp=sharing)
+
 [Project 1: Homemade switch](https://docs.google.com/document/d/1moIMH-AktVWSR1833GH_WB5l3k0nguCzhXzZJyowGz4/edit?usp=sharing)
+
+![IMG_7077](https://github.com/user-attachments/assets/e2b6699b-8b0f-4c74-8cea-2c7411a36d37)
+![IMG_7078](https://github.com/user-attachments/assets/28e6969e-5cfc-4f38-b7b2-fbee20425207)
+![IMG_7079](https://github.com/user-attachments/assets/57111962-e29a-4347-b994-d3d46d7a2112)
+
+
 
 Read:
 Switches, Chapter 3  of[ Make: Wearable Electronics by Kate Hartman](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=sharing)
