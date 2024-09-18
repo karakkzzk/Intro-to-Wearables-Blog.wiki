@@ -1,4 +1,15 @@
 Welcome to the Intro-to-Wearables-Blog wiki!
+
+# Assignment 2
+PComp Lab(s):
+[Lab: Practice with a multimeter](https://docs.google.com/document/d/1iG-I4qj8AGBvXR4HMidr6qQIhVpLTf6FMN5CJBtEaDg/edit?usp=sharing)
+[Lab: Wires and Breadboards](https://docs.google.com/document/d/1XJPeSFPp4xJSmP0q9o4IvFwVPH7vj8gxext8d8oahJ0/edit?usp=sharing)
+[Project 1: Homemade switch](https://docs.google.com/document/d/1moIMH-AktVWSR1833GH_WB5l3k0nguCzhXzZJyowGz4/edit?usp=sharing)
+
+Read:
+Switches, Chapter 3  of[ Make: Wearable Electronics by Kate Hartman](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=sharing)
+Blog any questions you have as we will go over them in class.  If you do not have any questions, please note this and why (ex. I am familiar with this aspect of electronics, etc.)
+
 # Assignment 1
 - Think about how you exist in the world today. Consider the various settings you enter and how those environments and people have had an impact on your presentation. *Feel free to share as much or as little as you would like. The goal is for me to get to know more about you and for you to take time to really think about you in space as it relates to adornment, gesture and communication.*
     - **Journal** your observations of the following:
