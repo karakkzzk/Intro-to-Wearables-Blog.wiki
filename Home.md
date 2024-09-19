@@ -4,7 +4,7 @@ Welcome to the Intro-to-Wearables-Blog wiki!
 PComp Lab(s):
 
 [Lab: Practice with a multimeter](https://docs.google.com/document/d/1iG-I4qj8AGBvXR4HMidr6qQIhVpLTf6FMN5CJBtEaDg/edit?usp=sharing)
-![IMG_7089](https://github.com/user-attachments/assets/583d299b-022d-4624-9b34-8ab8e6537cdb)
+![IMG_7089](https://github.com/user-attachments/assets/b2ab405f-29ac-4fe1-8aa3-514114b196a4)
 
 [Lab: Wires and Breadboards](https://docs.google.com/document/d/1XJPeSFPp4xJSmP0q9o4IvFwVPH7vj8gxext8d8oahJ0/edit?usp=sharing)
 
