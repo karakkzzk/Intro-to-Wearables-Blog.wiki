@@ -28,7 +28,7 @@ For this project, I modified a bunny I had that I have alway found creepy to cre
 
 Read:
 Switches, Chapter 3  of[ Make: Wearable Electronics by Kate Hartman](https://drive.google.com/file/d/1e86ZpGGC1Ofs6WcH3Q1oezjFGle2dQV9/view?usp=sharing)
-Blog any questions you have as we will go over them in class.  If you do not have any questions, please note this and why (ex. I am familiar with this aspect of electronics, etc.)
+Blog any questions you have as we will go over them in class.  If you do not have any questions, please note this and why (ex. I am familiar with this aspect of electronics, etc.) - I learned advanced physics in 1st year of college and is familiar with the topic!
 
 # Assignment 1
 - Think about how you exist in the world today. Consider the various settings you enter and how those environments and people have had an impact on your presentation. *Feel free to share as much or as little as you would like. The goal is for me to get to know more about you and for you to take time to really think about you in space as it relates to adornment, gesture and communication.*
