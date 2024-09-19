@@ -7,6 +7,9 @@ PComp Lab(s):
 
 [Lab: Wires and Breadboards](https://docs.google.com/document/d/1XJPeSFPp4xJSmP0q9o4IvFwVPH7vj8gxext8d8oahJ0/edit?usp=sharing)
 
+![IMG_7085](https://github.com/user-attachments/assets/bb0eccdc-ecb5-45fe-a0ce-84d08a052320)
+
+
 [Project 1: Homemade switch](https://docs.google.com/document/d/1moIMH-AktVWSR1833GH_WB5l3k0nguCzhXzZJyowGz4/edit?usp=sharing)
 
 **Creepy Bunny**
